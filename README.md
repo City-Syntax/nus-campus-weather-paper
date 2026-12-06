@@ -2,6 +2,8 @@
 
 Hourly meteorological observations from a **40-station automatic weather station (AWS) network** deployed across the National University of Singapore (NUS) main campus for the full calendar year 2025. To our knowledge, it is among the densest openly available, research-grade urban meteorological networks reported to date.
 
+📄 **Paper:** Lim, J. et al. An hourly meteorological dataset from a high-density 40-station campus weather network in tropical Singapore. *Scientific Data* (2026). https://www.nature.com/articles/s41597-026-08916-3
+
 > ⚠️ **Wind data:** gap-filled wind speed and direction (flag 1–2) have little or no skill at this scale, because neighbouring stations only 100–200 m apart experience very different local wind. **Use only original observations (flag = 0) for wind analyses** — e.g. `ncw.load_station("WS01", imputed=True, observed_only=True)`.
 
 ---

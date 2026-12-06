@@ -70,5 +70,13 @@
     "tropical",
     "gap filling",
     "XGBoost"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-026-08916-3",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
   ]
 }
