@@ -193,7 +193,9 @@ python code/6_plot_imputation_examples.py  # → figures/Fig10
 
 ## 📄 Citation
 
-Lim, J. et al. *An hourly meteorological dataset from a high-density 40-station campus weather network in tropical Singapore.* Scientific Data (under review). Dataset: Zenodo, https://doi.org/10.5281/zenodo.20477760 (all versions; cite the version DOI shown on the Zenodo record you used).
+Lim, J. et al. An hourly meteorological dataset from a high-density 40-station campus weather network in tropical Singapore. *Scientific Data* (2026). https://www.nature.com/articles/s41597-026-08916-3
+
+Dataset: Zenodo, https://doi.org/10.5281/zenodo.24040853 (v1.2.0, as used in the paper; all versions: https://doi.org/10.5281/zenodo.20477760). If you use another version, cite the version DOI shown on its Zenodo record.
 
 ---
 
